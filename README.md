@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://github.com/mohamedomustafam-ux?tab=repositories">
-    <!-- <img src="https://raw.githubusercontent.com/mohamedomustafam-ux/mohamedomustafam-ux/main/assets/banner.png" alt="Mohamed Osman - Aspiring Biomedical Engineer" width="100%"> -->
+    <img src="https://raw.githubusercontent.com/mohamedomustafam-ux/mohamedomustafam-ux/main/assets/banner.png" alt="Mohamed Osman - Aspiring Biomedical Engineer" width="100%">
   </a>
 </div>
 
