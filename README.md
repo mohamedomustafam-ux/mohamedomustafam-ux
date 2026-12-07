@@ -6,7 +6,7 @@
 
 <br>
 
-<h3 align="center">Biomedical engineering for diagnostic devices, artificial intelligence and computer vision</h3>
+<h3 align="center">I aim to become a biomedical engineer specializing in diagnostic devices, artificial intelligence, and computer vision.</h3>
 
 <p align="center">
   <a href="https://github.com/mohamedomustafam-ux">
