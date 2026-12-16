@@ -16,9 +16,23 @@
 
 ## [Technical Project Portfolio](https://drive.google.com/file/d/1VIJW7OGEnzBoMYgGOzjBEr7bjf6koawv/view?usp=sharing)
 
-A short PDF that brings my work together, with the limits of each project stated openly: heart failure data analysis, an EEG signal exercise, the MediGuard prototype and a paper concept for a medical device.
+<table>
+  <tr>
+    <td width="28%" valign="top">
+      <a href="https://drive.google.com/file/d/1VIJW7OGEnzBoMYgGOzjBEr7bjf6koawv/view?usp=sharing">
+        <img src="https://raw.githubusercontent.com/mohamedomustafam-ux/mohamedomustafam-ux/main/assets/portfolio-cover.jpg" alt="Technical Project Portfolio, cover" width="100%">
+      </a>
+    </td>
+    <td valign="top">
+      A short PDF that brings my work together, with the limits of each project stated openly: heart failure data analysis, an EEG signal exercise, the MediGuard prototype and a paper concept for a medical device.
+      <br><br>
+      <a href="https://drive.google.com/file/d/1VIJW7OGEnzBoMYgGOzjBEr7bjf6koawv/view?usp=sharing">
+        <img src="https://img.shields.io/badge/Technical%20Project%20Portfolio-Open%20PDF-0066CC?style=for-the-badge" alt="Open the portfolio (PDF)">
+      </a>
+    </td>
+  </tr>
+</table>
 
-[![Open the portfolio (PDF)](https://img.shields.io/badge/Technical%20Project%20Portfolio-Open%20PDF-0066CC?style=for-the-badge)](https://drive.google.com/file/d/1VIJW7OGEnzBoMYgGOzjBEr7bjf6koawv/view?usp=sharing)
 
 ## About
 
